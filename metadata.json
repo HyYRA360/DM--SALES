@@ -1,0 +1,6 @@
+{
+  "name": "Dental Monkey Sales Central",
+  "description": "Searchable 50-objection sales playbook, offer reference, and roleplay practice hub for Dental Monkey teams selling the ₹10,000 Dental Clinic Website Package.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
